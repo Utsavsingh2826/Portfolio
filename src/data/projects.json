@@ -1,0 +1,26 @@
+[
+  {
+    "title": "CodeIT-ai - AI-Powered Code Platform",
+    "imageSrc": "projects/project.png",
+    "description": "Built a full-stack AI-powered platform for real-time in-browser code execution using WebContainer API, with live collaboration, file-tree views, and project messaging. Integrated Socket.IO for synchronized file sharing and team collaboration across distributed environments.",
+    "skills": ["React", "Node.js", "Express.js", "MongoDB", "Redis", "Socket.IO", "WebContainer API"],
+    "demo": "https://code-ai-flame.vercel.app",
+    "source": "https://github.com/Utsavsingh2826/CodeIT-ai-"
+  },
+  {
+    "title": "💍 KynaJewels Admin System",
+    "imageSrc": "projects/project.png",
+    "description": "Designed and developed a full-stack e-commerce Admin Dashboard for a jewelry business, enabling real-time order tracking, customer management, and advanced analytics. Built 10+ RESTful APIs with secure JWT authentication and role-based access control.",
+    "skills": ["React.js", "Node.js", "Express.js", "MongoDB", "Zustand", "Tailwind CSS", "JWT", "RBAC"],
+    "demo": "https://kynajewels-one.vercel.app/upload-your-design/rings",
+    "source": "https://github.com/ad807/kynajewels"
+  },
+  {
+    "title": "MBA-BURGER-WALA",
+    "imageSrc": "projects/project.png",
+    "description": "A burger-ordering web app with real-time order tracking, inventory management, and secure admin/user separation. Features JWT-based authentication, automated invoice generation with tax breakdown, and streamlined admin workflow.",
+    "skills": ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Real-time Tracking", "SCSS"],
+    "demo": "https://mba-burger-demo.com",
+    "source": "https://github.com/Utsavsingh2826/MBA-BURGER-WALA"
+  }
+]

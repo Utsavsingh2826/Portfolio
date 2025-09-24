@@ -1,0 +1,46 @@
+[
+  {
+    "title": "React.js",
+    "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "Node.js",
+    "imageSrc": "skills/node.png"
+  },
+  {
+    "title": "Express.js",
+    "imageSrc": "skills/figma.png"
+  },
+  {
+    "title": "MongoDB",
+    "imageSrc": "skills/mongodb.png"
+  },
+  {
+    "title": "Socket.IO",
+    "imageSrc": "skills/html.png"
+  },
+  {
+    "title": "Gen AI 🤖",
+    "imageSrc": "skills/css.png"
+  },
+  {
+    "title": "Redis",
+    "imageSrc": "skills/graphql.png"
+  },
+  {
+    "title": "Docker",
+    "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "SQL",
+    "imageSrc": "skills/node.png"
+  },
+  {
+    "title": "Java",
+    "imageSrc": "skills/figma.png"
+  },
+  {
+    "title": "Passport.js",
+    "imageSrc": "skills/mongodb.png"
+  }
+]

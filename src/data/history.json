@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Full Stack Developer",
+    "organisation": "Real Value Infospace",
+    "startDate": "Sept, 2025",
+    "endDate": "Present",
+    "experiences": [
+      "Built a real estate valuer management platform using React.js, Node.js, Express.js, and MongoDB",
+      "Developed secure REST APIs with JWT, role-based access, and audit logging",
+      "Implemented WhatsApp & Email automation, bulk messaging, and real-time collaboration with Socket.IO",
+      "Designed responsive admin dashboard with advanced filtering, analytics, and lead tracking"
+    ],
+    "imageSrc": "history/google.png"
+  },
+  {
+    "role": "Freelance Full-Stack Developer",
+    "organisation": "KynaJewels",
+    "startDate": "Jan, 2025",
+    "endDate": "Present",
+    "experiences": [
+      "Designed and developed a full-stack e-commerce Admin Dashboard for jewelry business",
+      "Built 10+ RESTful APIs with secure JWT authentication and role-based access control (RBAC)",
+      "Implemented real-time order lifecycle tracking and payment status management",
+      "Created advanced analytics dashboard with revenue trends and customer behavior insights",
+      "Delivered 90% reduction in manual order processing time and centralized inventory management"
+    ],
+    "imageSrc": "history/netflix.png"
+  },
+  {
+    "role": "Full Stack Developer",
+    "organisation": "SDAC",
+    "startDate": "Apr, 2025",
+    "endDate": "Jul, 2025",
+    "experiences": [
+      "Designed and implemented backend logic for automating container volume calculation",
+      "Developed algorithms for product fitting and tax-inclusive billing in logistics environment",
+      "Built container volume calculation from dimensions and product unit fit determination",
+      "Generated billing components including freight, rent, handling, transport, insurance, GST, and service tax"
+    ],
+    "imageSrc": "history/microsoft.png"
+  }
+]
